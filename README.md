@@ -43,6 +43,3 @@ A proposta enfatiza o uso da IA como ferramenta de aprendizagem ativa, combinand
 
 📌 Este documento serve como registro do desafio e como base para futuras revisões e estudos.
 
-
-📌 Este documento serve como registro do desafio e como base para futuras revisões e estudos.
-
