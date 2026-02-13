@@ -41,9 +41,11 @@ A proposta enfatiza o uso da IA como ferramenta de aprendizagem ativa, combinand
 ## 🔗 Link do Exercício Finalizado
 👉 [Acesse o exercício completo no NotebookLM](https://notebooklm.google.com/notebook/6760e141-1703-44e3-beba-cf77232da8e3)
 
+<img width="1919" height="986" alt="image" src="https://github.com/user-attachments/assets/ee84f784-709c-41f6-8861-9bb148f45730" />
+
 <img width="1914" height="999" alt="image" src="https://github.com/user-attachments/assets/ab416a58-5ba4-4a23-8a95-0df4f035ee78" />
 
-<img width="1919" height="986" alt="image" src="https://github.com/user-attachments/assets/ee84f784-709c-41f6-8861-9bb148f45730" />
+<img width="1918" height="983" alt="image" src="https://github.com/user-attachments/assets/4929a17b-8446-47d9-9676-c0ee05badcd6" />
 
 <img width="1917" height="991" alt="image" src="https://github.com/user-attachments/assets/4ee16998-7905-411b-a438-4c70ea3eca52" />
 
